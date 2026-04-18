@@ -1,0 +1,11 @@
+{
+  "name": "quotecraft-pdf-server",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^22.6.0"
+  }
+}
